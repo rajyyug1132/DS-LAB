@@ -17,3 +17,7 @@ DS LAB SOFT COPY
 | 7c | Queue using linked list | lab 7 output.pdf |
 | 8 | Doubly linked list: insert to the left of a node, delete by value, display | lab 8 output.pdf |
 | 9 | Doubly linked list: replace the minimum sum adjacent pair with its sum | lab 9 output.pdf |
+| 10 | Binary search tree: construct, inorder/preorder/postorder traversal, display | lab 10 output.pdf |
+| 11a | Graph traversal using BFS (adjacency matrix) | lab 11 output.pdf |
+| 11b | Check whether a graph is connected using DFS | lab 11 output.pdf |
+| 12 | Hashing with linear probing, H(K) = K mod m | lab 12 output.pdf |
